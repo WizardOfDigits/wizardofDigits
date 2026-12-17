@@ -14,9 +14,9 @@
 <div>
   <h2 align="center">About Me</h2>
   <ul align="left">
-    <li>👨🏻‍💻 I'm a self-taught passionate Full Stack Web Developer based in Nepal 🇳🇵.</li>
-    <li>📚 I'm currently learning Web Development and all the random things that Technology offers.</li>
-    <li>❤️ My favorite programming languages are <b>JavaScript & TypeScript</b>.</li>
+    <li>Error 404: Social life not found. 😂.</li>
+    <li>99% human, 1% Wi-Fi dependent. 📶</li>
+    <li>I'm not perfect, but at least I'm not a Windows update.</li>
   </ul>
 </div>
 
